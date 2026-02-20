@@ -16,8 +16,7 @@ An AI-powered agentic honeypot designed to detect scams, extract actionable inte
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd "d:\Old laptop data\Python Haier\Python FIles\NLP to SQL"
+git clone https://github.com/Abhisheksharma425/Agentic-Honeypot-GUVI.git
 ```
 
 ### 2. Install dependencies
@@ -45,13 +44,13 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 
 ## API Endpoint
 
-- **URL**: `https://agentic-honeypot-tjxv.onrender.com/api/honeypot`
+- **URL**: `https://agentic-honeypot-guvi-3hso.onrender.com/api/honeypot`
 - **Method**: `POST`
 - **Authentication**: `x-api-key` header
 
 ### Example Request
 ```bash
-curl -X POST https://agentic-honeypot-tjxv.onrender.com/api/honeypot \
+curl -X POST https://agentic-honeypot-guvi-3hso.onrender.com/api/honeypot \
   -H "x-api-key: your-secret-key" \
   -H "Content-Type: application/json" \
   -d '{
